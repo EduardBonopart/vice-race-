@@ -1,0 +1,18 @@
+{
+  "name": "Vice Race",
+  "short_name": "Vice Race",
+  "description": "Неоновая 3D-гонка в стиле Vice City",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0d0221",
+  "theme_color": "#ff2a85",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
