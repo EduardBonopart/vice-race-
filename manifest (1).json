@@ -1,0 +1,29 @@
+{
+  "id": "/vice-race/",
+  "name": "Vice Race",
+  "short_name": "Vice Race",
+  "description": "Неоновая 3D-гонка в стиле Vice City",
+  "start_url": "./index.html",
+  "scope": "./",
+  "lang": "ru",
+  "dir": "ltr",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0d0221",
+  "theme_color": "#ff2a85",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
